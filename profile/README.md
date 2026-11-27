@@ -1,0 +1,72 @@
+<div align="center">
+
+# Hotroso
+
+**Lightweight, local-first open-source libraries, AI/OCR tools, and practical apps built for speed and privacy.**
+
+[![Website](https://img.shields.io/badge/Website-hotroso.github.io-0A66C2?style=flat-square&logo=googlechrome&logoColor=white)](https://hotroso.github.io)
+[![PyPI - captcha-onnx](https://img.shields.io/pypi/v/captcha-onnx?style=flat-square&label=PyPI%20captcha-onnx)](https://pypi.org/project/captcha-onnx/)
+[![Open Source](https://img.shields.io/badge/Open%20Source-MIT-2ea44f?style=flat-square)](https://github.com/hotroso)
+[![Location](https://img.shields.io/badge/Made%20in-Vietnam-DA251D?style=flat-square)](https://github.com/hotroso)
+
+</div>
+
+---
+
+## About Us
+
+**Hotroso** (*Hỗ Trợ Giải Pháp Số*) builds free, open-source developer tools, lightweight AI/OCR libraries, and offline-friendly applications. We focus on clean engineering, minimal dependencies, and privacy-first software that runs locally on your own hardware without hidden cloud lock-in.
+
+---
+
+## Featured Open-Source Projects
+
+### AI, OCR & Python Libraries
+
+| Project | Description | Install / Link |
+| --- | --- | --- |
+| **[captcha-onnx](https://github.com/hotroso/captcha-onnx)** | Lightweight, fast Python Captcha OCR library powered by ONNX Runtime with a bundled 1.7 MB CRNN-CTC model — zero TensorFlow or OpenCV dependencies. | `pip install captcha-onnx` |
+| **[document-to-markdown](https://github.com/hotroso/document-to-markdown)** | 100% local converter turning PDF, DOCX, PPTX, Excel, Email (EML/MSG), HTML, CSV, and images into clean AI/RAG-ready Markdown with PaddleOCR. | [Repository](https://github.com/hotroso/document-to-markdown) |
+
+### Online Developer Utilities
+
+| Project | Description | Link |
+| --- | --- | --- |
+| **[Hotroso DevTools](https://github.com/hotroso/hotroso.github.io)** | Free, browser-based developer utilities — QR code generator & scanner, JSON formatter/validator, string escapers (Java/HTML/XML/SQL/CSV), UUID & password generators. | [hotroso.github.io](https://hotroso.github.io) |
+
+### Mobile & Self-Hosted Apps
+
+| Project | Description | Stack |
+| --- | --- | --- |
+| **[am-lich-viet-nam](https://github.com/hotroso/am-lich-viet-nam)** & **[iOS](https://github.com/hotroso/am-lich-viet-nam-ios)** | Offline Vietnamese Lunar–Solar Calendar app featuring Can Chi, auspicious hours, solar terms, lunar event reminders, and home-screen widgets. | Kotlin · Swift |
+| **[photovault](https://github.com/hotroso/photovault)** | Self-hosted personal cloud & media vault for keeping your data under your own control. | Go |
+| **[auto-payment](https://github.com/hotroso/auto-payment)** | Automated payment integration and tooling. | Kotlin |
+
+---
+
+## Our Principles
+
+- **Local-First & Private** — Our tools and AI models run offline on your machine whenever possible.
+- **Lightweight & Fast** — Minimal dependencies, small footprints (like ONNX Runtime instead of heavy frameworks), and instant startup.
+- **Open & Community-Driven** — Free to use, inspect, and extend under permissive open-source licenses.
+
+---
+
+## Tech Stack
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![ONNX Runtime](https://img.shields.io/badge/ONNX_Runtime-005CED?style=flat-square&logo=onnx&logoColor=white)
+![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
+![Swift](https://img.shields.io/badge/Swift-F05138?style=flat-square&logo=swift&logoColor=white)
+![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+
+---
+
+## Connect & Contribute
+
+- **Website & DevTools**: [hotroso.github.io](https://hotroso.github.io)
+- **GitHub**: [github.com/hotroso](https://github.com/hotroso)
+- **PyPI**: [pypi.org/project/captcha-onnx](https://pypi.org/project/captcha-onnx/)
+
+Contributions, bug reports, and feature ideas are always welcome — feel free to open an issue or pull request in any repository!

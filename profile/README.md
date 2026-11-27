@@ -39,7 +39,7 @@
 | Project | Description | Stack |
 | --- | --- | --- |
 | **[am-lich-viet-nam](https://github.com/hotroso/am-lich-viet-nam)** & **[iOS](https://github.com/hotroso/am-lich-viet-nam-ios)** | Offline Vietnamese Lunar–Solar Calendar app featuring Can Chi, auspicious hours, solar terms, lunar event reminders, and home-screen widgets. | Kotlin · Swift |
-| **[photovault](https://github.com/hotroso/photovault)** | Self-hosted personal cloud & media vault for keeping your data under your own control. | Go |
+| **[photovault](https://github.com/hotroso/photovault)** | Lightweight Nextcloud-compatible photo & video backup server with bit-exact raw originals, SHA-256 verification, and a fast web gallery. | Go · PostgreSQL · Redis |
 | **[auto-payment](https://github.com/hotroso/auto-payment)** | Automated payment integration and tooling. | Kotlin |
 
 ---

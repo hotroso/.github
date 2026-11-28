@@ -34,7 +34,7 @@
 | Project | Description | Live Site |
 | --- | --- | --- |
 | **[Hotroso DevTools](https://github.com/hotroso/hotroso.github.io)** | Free browser developer utilities — QR generator & file scanner, Base64/URL/Escape tools, JSON/JS/CSS formatters & minifiers, UUID & password generators. | [hotroso.github.io](https://hotroso.github.io) |
-| **[MD Helper](https://github.com/hotromd)** | Local-first browser Markdown editor, Pro WYSIWYG mode, Mermaid diagrams, KaTeX math, GitHub alerts, and Word/PDF/HTML/ZIP export. | [hotromd.github.io](https://hotromd.github.io) |
+| **[MD Helper](https://github.com/mdhelper)** | Local-first browser Markdown editor, Pro WYSIWYG mode, clean Markdown table paste, nested folders, Mermaid, KaTeX, GitHub alerts, and Word/PDF/HTML/ZIP export. | [mdhelper.github.io](https://mdhelper.github.io) |
 | **[Hỗ Trợ Bản Đồ](https://github.com/hotrobando)** | Plot VN2000 & WGS84 land parcel coordinates on maps, measure area/perimeter/edges, export GeoJSON & share links. | [hotrobando.github.io](https://hotrobando.github.io) |
 | **[Yêu Lịch Sử](https://github.com/yeulichsu)** | Interactive Vietnamese History Timeline powered by localized TimelineJS v3 with multimedia & JSON manager. | [yeulichsu.github.io](https://yeulichsu.github.io) |
 | **[Coplay Game](https://github.com/coplay-game)** | Free face-to-face 2-player same-screen browser games for kids & families (offline PWA). | [coplay-game.github.io](https://coplay-game.github.io) |

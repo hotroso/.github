@@ -21,12 +21,13 @@
 
 ## Featured Open-Source Projects
 
-### AI, OCR & Python Libraries
+### AI, OCR, Python & PHP Libraries
 
 | Project | Description | Install / Link |
 | --- | --- | --- |
 | **[captcha-onnx](https://github.com/hotroso/captcha-onnx)** | Lightweight, fast Python Captcha OCR library powered by ONNX Runtime with a bundled 1.7 MB CRNN-CTC model — zero TensorFlow or OpenCV dependencies. | `pip install captcha-onnx` |
 | **[document-to-markdown](https://github.com/hotroso/document-to-markdown)** | 100% local converter turning PDF, DOCX, PPTX, Excel, Email (EML/MSG), HTML, CSV, and images into clean AI/RAG-ready Markdown with PaddleOCR. | [Repository](https://github.com/hotroso/document-to-markdown) |
+| **[reactphp-device-bridge](https://github.com/hotroso/reactphp-device-bridge)** | Asynchronous, event-driven TCP socket & HTTP device bridge library for PHP 8.1+ built on ReactPHP with newline framing, token auth, JSON API & dashboard. | `composer require hotroso/reactphp-device-bridge` |
 
 ### Web Apps & Online Utilities Ecosystem
 
@@ -62,6 +63,7 @@
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![ONNX Runtime](https://img.shields.io/badge/ONNX_Runtime-005CED?style=flat-square&logo=onnx&logoColor=white)
 ![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
 ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
 ![Swift](https://img.shields.io/badge/Swift-F05138?style=flat-square&logo=swift&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
@@ -74,5 +76,7 @@
 - **Website & DevTools**: [hotroso.github.io](https://hotroso.github.io)
 - **GitHub**: [github.com/hotroso](https://github.com/hotroso)
 - **PyPI**: [pypi.org/project/captcha-onnx](https://pypi.org/project/captcha-onnx/)
+- **Go Packages**: [pkg.go.dev/github.com/hotroso/photovault](https://pkg.go.dev/github.com/hotroso/photovault)
+- **Packagist**: [packagist.org/packages/hotroso/reactphp-device-bridge](https://packagist.org/packages/hotroso/reactphp-device-bridge)
 
 Contributions, bug reports, and feature ideas are always welcome — feel free to open an issue or pull request in any repository!
